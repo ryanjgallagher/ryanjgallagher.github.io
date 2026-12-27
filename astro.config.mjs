@@ -15,7 +15,7 @@ export default defineConfig({
       themes: { light: 'one-light', dark: 'one-dark-pro' },
     },
   },
-  // Old Jekyll pages that no longer exist. Publication URLs are unchanged.
+  // Old Jekyll pages that no longer exist, and renamed publications.
   redirects: {
     '/research': '/about/',
     '/contact': '/about/',
@@ -24,5 +24,6 @@ export default defineConfig({
     '/code/corex/overview': '/',
     '/code/word_shift/overview': '/',
     '/code/sbms/overview': '/',
+    '/publications/waldherr2025waves': '/publications/waldherr2026waves/',
   },
 });

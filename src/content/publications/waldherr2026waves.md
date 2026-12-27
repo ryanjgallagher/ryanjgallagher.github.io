@@ -10,7 +10,7 @@ authors:
   - Dominic Ridley
   - Brooke Foucault Welles
 venue: Social Science Computer Review
-year: 2025
+year: 2026
 type: journal
 peerReviewed: true
 categories:
@@ -19,6 +19,9 @@ categories:
   - Black Lives Matter
 scholarId: YsMSGLbcyi4C
 doi: 10.1177/08944393251364290
+volume: "44"
+issue: "5"
+pages: "813-833"
 publisher: SAGE Publications
 links:
   - type: article
